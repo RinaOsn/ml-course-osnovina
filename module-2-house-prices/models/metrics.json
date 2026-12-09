@@ -1,0 +1,72 @@
+{
+  "dataset": "House Prices - Advanced Regression Techniques",
+  "trained_date": "2026-12-09",
+  "n_train": 1166,
+  "n_test": 292,
+  "n_features": 220,
+  "best_linear_model": "Lasso",
+  "best_overall_model": "Stacking (Ridge+Lasso+ENet+XGB)",
+  "linear_regression": {
+    "rmse_log": 0.13213637183799767,
+    "mae_log": 0.09216385738499072,
+    "r2_log": 0.896426576559057,
+    "rmse_real": 22478.308610525233,
+    "mae_real": 15680.188272219231,
+    "r2_real": 0.9085265573036421,
+    "train_time_sec": 0.05855039996095002
+  },
+  "ridge": {
+    "alpha": 300.0,
+    "cv_rmse_log": 0.11592464678037348,
+    "rmse_log": 0.13197454963602143,
+    "mae_log": 0.08955600686842777,
+    "r2_log": 0.8966801057920069,
+    "rmse_real": 22080.005498280058,
+    "mae_real": 15380.944867476843,
+    "r2_real": 0.9117395535350558,
+    "train_time_sec": 5.2361489000031725
+  },
+  "lasso": {
+    "alpha": 0.003,
+    "cv_rmse_log": 0.11361345174210442,
+    "rmse_log": 0.12205926475900553,
+    "mae_log": 0.08340218104211136,
+    "r2_log": 0.9116218157333755,
+    "rmse_real": 19879.328339699947,
+    "mae_real": 14138.281199313606,
+    "r2_real": 0.9284563358045241,
+    "n_features_selected": 93,
+    "n_features_dropped": 127,
+    "train_time_sec": 0.6838014000095427
+  },
+  "elasticnet": {
+    "alpha": 0.01,
+    "l1_ratio": 0.3,
+    "cv_rmse_log": 0.11350729434253867,
+    "rmse_log": 0.12235508052646792,
+    "mae_log": 0.08336031212364155,
+    "r2_log": 0.9111929201376445,
+    "rmse_real": 19880.289562842587,
+    "mae_real": 14114.643765998831,
+    "r2_real": 0.9284494169502088,
+    "train_time_sec": 2.2496361000230536
+  },
+  "xgboost_bonus": {
+    "rmse_log": 0.12371458933733656,
+    "mae_log": 0.08221752934990566,
+    "r2_log": 0.9092084540180527,
+    "rmse_real": 20186.6718722993,
+    "mae_real": 14262.720542594172,
+    "r2_real": 0.9262270393090102,
+    "train_time_sec": 0.4866600999375805
+  },
+  "stacking_bonus": {
+    "rmse_log": 0.11948812740450086,
+    "mae_log": 0.07971572828886131,
+    "r2_log": 0.9153059140075007,
+    "rmse_real": 19261.464154703415,
+    "mae_real": 13593.386466991447,
+    "r2_real": 0.9328344834366377,
+    "train_time_sec": 1.7588311999570578
+  }
+}
