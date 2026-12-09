@@ -1,2 +1,23 @@
+# Python & Jupyter
 __pycache__/
+*.py[cod]
+*$py.class
 .ipynb_checkpoints/
+.pytest_cache/
+*.egg-info/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# CatBoost temporary training logs
+catboost_info/
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.tmp
