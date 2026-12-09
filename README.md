@@ -16,10 +16,6 @@
 | 1 | `module-1-titanic` | EDA + бинарная классификация | ✅ Готово | [Открыть](./module-1-titanic/) · [Ноутбук](./module-1-titanic/notebook.ipynb) |
 | 2 | `module-2-house-prices` | Предобработка + регрессия | ✅ Готово | [Открыть](./module-2-house-prices/) · [Ноутбук](./module-2-house-prices/notebook.ipynb) |
 | 3 | `module-3-churn` | Ансамблевые методы (Optuna + SHAP) | ✅ Готово | [Открыть](./module-3-churn/) · [Ноутбук](./module-3-churn/notebook.ipynb) |
-| 4 | `module-4-features` | Инженерия признаков | ⏳ Ожидается | — |
-| 5 | `module-5-timeseries` | Временные ряды | ⏳ Ожидается | — |
-| 6 | `module-6-neural` | Нейросетевые архитектуры | ⏳ Ожидается | — |
-| 7 | `module-7-mlops` | MLOps и деплой | ⏳ Ожидается | — |
 
 ---
 
