@@ -13,9 +13,9 @@
 
 | # | Модуль | Тема | Статус | Ссылка |
 |---|--------|------|--------|--------|
-| 1 | `module-1-titanic` | EDA + бинарная классификация | ✅ Готово | [Открыть](./module-1-titanic/) · [Ноутбук](./module-1-titanic/notebook.ipynb) |
-| 2 | `module-2-house-prices` | Предобработка + регрессия | ✅ Готово | [Открыть](./module-2-house-prices/) · [Ноутбук](./module-2-house-prices/notebook.ipynb) |
-| 3 | `module-3-churn` | Ансамблевые методы (Optuna + SHAP) | ✅ Готово | [Открыть](./module-3-churn/) · [Ноутбук](./module-3-churn/notebook.ipynb) |
+| 1 | `module-1-titanic` | EDA + бинарная классификация | ✅ Готово | [Открыть](./module-1-titanic/) |
+| 2 | `module-2-house-prices` | Предобработка + регрессия | ✅ Готово | [Открыть](./module-2-house-prices/) |
+| 3 | `module-3-churn` | Ансамблевые методы (Optuna + SHAP) | ✅ Готово | [Открыть](./module-3-churn/) |
 
 ---
 
