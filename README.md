@@ -23,9 +23,9 @@
 
 | Модуль | Датасет | Лучшая модель | Основная метрика | Доп. метрики / бонусы | Дата сдачи |
 |--------|---------|---------------|------------------|-----------------------|------------|
-| **1** | Titanic | Logistic Regression (`C=1.0`, L2) | **ROC-AUC = 0.8486** | Accuracy = 0.8045, F1 = 0.7287 · Бонус: Random Forest (`GridSearchCV`, Acc = 0.8101), XGBoost | 2026-12-09 |
-| **2** | House Prices | Stacking (`Ridge+Lasso+ENet+XGB`) / Lasso (`α=0.003`) | **R² (log) = 0.9153** (Lasso: **0.9116**) | R² ($) = 0.9328, RMSE = \$19 261, MAE = \$13 593 · Lasso отобрал 93 из 220 признаков | 2026-12-09 |
-| **3** | Telco Customer Churn | LightGBM (`Optuna`, 35 trials) | **ROC-AUC = 0.8492** (CV: **0.8501**) | Recall = 0.8102, F1 = 0.6273 (0.6423 при пороге 0.60) · Бонус: Stacking (Acc = 0.8055) + SHAP | 2026-12-09 |
+| **1** | Titanic | Logistic Regression (`C=1.0`, L2) | **ROC-AUC = 0.8486** | Accuracy = 0.8045, F1 = 0.7287 · Бонус: Random Forest (`GridSearchCV`, Acc = 0.8101), XGBoost | 15.12.26 |
+| **2** | House Prices | Stacking (`Ridge+Lasso+ENet+XGB`) / Lasso (`α=0.003`) | **R² (log) = 0.9153** (Lasso: **0.9116**) | R² ($) = 0.9328, RMSE = \$19 261, MAE = \$13 593 · Lasso отобрал 93 из 220 признаков | 15.12.26 |
+| **3** | Telco Customer Churn | LightGBM (`Optuna`, 35 trials) | **ROC-AUC = 0.8492** (CV: **0.8501**) | Recall = 0.8102, F1 = 0.6273 (0.6423 при пороге 0.60) · Бонус: Stacking (Acc = 0.8055) + SHAP | 15.12.26 |
 
 ---
 
